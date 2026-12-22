@@ -451,7 +451,7 @@ export default function Home() {
 					<div className="vd-credits-bar">
 						<span>Original Engine & Design by <a href="https://github.com/seanghay" target="_blank" rel="noopener noreferrer">@seanghay</a></span>
 						<span>•</span>
-						<span>Enhanced by <a href="https://github.com/junksidetm" target="_blank" rel="noopener noreferrer">@junksidetm</a></span>
+						<span>Enhanced by <a href="https://github.com/mrdarksidetm" target="_blank" rel="noopener noreferrer">@mrdarksidetm</a></span>
 					</div>
 
 					{/* GitHub Star Row */}
@@ -466,12 +466,12 @@ export default function Home() {
 						>Star Upstream</GitHubButton>
 
 						<GitHubButton
-							href="https://github.com/junksidetm/vector-drawable-nextjs"
+							href="https://github.com/mrdarksidetm/vector-drawable-nextjs"
 							data-color-scheme="no-preference: light; light: dark; dark: dark;"
 							data-icon="octicon-star"
 							data-size="large"
 							data-show-count="true"
-							aria-label="Star junksidetm/vector-drawable-nextjs on GitHub"
+							aria-label="Star mrdarksidetm/vector-drawable-nextjs on GitHub"
 						>Star Fork</GitHubButton>
 					</div>
 				</div>
@@ -731,7 +731,7 @@ export default function Home() {
 
 					<div className="vd-footer-bottom">
 						<div className="vd-github">
-							<a href="https://github.com/junksidetm/vector-drawable-nextjs" target="_blank" rel="noopener noreferrer" title="View on GitHub">
+							<a href="https://github.com/mrdarksidetm/vector-drawable-nextjs" target="_blank" rel="noopener noreferrer" title="View on GitHub">
 								<ReactSVG src={getAssetUrl("github.svg")} />
 							</a>
 						</div>
@@ -741,7 +741,7 @@ export default function Home() {
 								Engine by <a href="https://github.com/seanghay" target="_blank" rel="noopener noreferrer">@seanghay</a>
 							</span>
 							<span className="vd-credit-pill">
-								Enhanced by <a href="https://github.com/junksidetm" target="_blank" rel="noopener noreferrer">@junksidetm</a>
+								Enhanced by <a href="https://github.com/mrdarksidetm" target="_blank" rel="noopener noreferrer">@mrdarksidetm</a>
 							</span>
 						</div>
 					</div>

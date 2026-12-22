@@ -7,7 +7,7 @@ export default function CodeiumFooter() {
 			<section className="codeium-skyline-wrapper" aria-hidden="true">
 				<div className="codeium-skyline-img-box">
 					<img
-						src="https://junksidetm.github.io/Codeium%20-%20Footer%20SVG.svg"
+						src="https://mrdarksidetm.github.io/Codeium%20-%20Footer%20SVG.svg"
 						alt=""
 						className="codeium-skyline-svg"
 						draggable="false"
@@ -23,7 +23,7 @@ export default function CodeiumFooter() {
 						<div className="footer-col brand-col">
 							<a href="#top" className="footer-brand-link" aria-label="Codeium by Darkside Studio">
 								<img
-									src="https://junksidetm.github.io/codeium-banner.svg"
+									src="https://mrdarksidetm.github.io/codeium-banner.svg"
 									alt="Codeium Banner"
 									className="footer-banner-img"
 									draggable="false"
@@ -44,22 +44,22 @@ export default function CodeiumFooter() {
 							</h4>
 							<ul className="footer-nav-list">
 								<li>
-									<a href="https://github.com/junksidetm/Wallet-Flutter" target="_blank" rel="noopener noreferrer">
+									<a href="https://github.com/mrdarksidetm/Wallet-Flutter" target="_blank" rel="noopener noreferrer">
 										Wallet-Flutter (M3)
 									</a>
 								</li>
 								<li>
-									<a href="https://github.com/junksidetm/Google-Emoji-3D" target="_blank" rel="noopener noreferrer">
+									<a href="https://github.com/mrdarksidetm/Google-Emoji-3D" target="_blank" rel="noopener noreferrer">
 										Google Emoji 3D
 									</a>
 								</li>
 								<li>
-									<a href="https://github.com/junksidetm/physics-wonderland" target="_blank" rel="noopener noreferrer">
+									<a href="https://github.com/mrdarksidetm/physics-wonderland" target="_blank" rel="noopener noreferrer">
 										Physics Wonderland
 									</a>
 								</li>
 								<li>
-									<a href="https://github.com/junksidetm/instafel" target="_blank" rel="noopener noreferrer">
+									<a href="https://github.com/mrdarksidetm/instafel" target="_blank" rel="noopener noreferrer">
 										Instafel (Unclone)
 									</a>
 								</li>
@@ -74,17 +74,17 @@ export default function CodeiumFooter() {
 							</h4>
 							<ul className="footer-nav-list">
 								<li>
-									<a href="https://github.com/junksidetm/Android-Battery-Unrestricted-Checker" target="_blank" rel="noopener noreferrer">
+									<a href="https://github.com/mrdarksidetm/Android-Battery-Unrestricted-Checker" target="_blank" rel="noopener noreferrer">
 										Battery Checker
 									</a>
 								</li>
 								<li>
-									<a href="https://github.com/junksidetm/Brave-Origin-Profile-Windows" target="_blank" rel="noopener noreferrer">
+									<a href="https://github.com/mrdarksidetm/Brave-Origin-Profile-Windows" target="_blank" rel="noopener noreferrer">
 										Brave Profile (Windows)
 									</a>
 								</li>
 								<li>
-									<a href="https://github.com/junksidetm/Brave-Origin-Profile-MacOS" target="_blank" rel="noopener noreferrer">
+									<a href="https://github.com/mrdarksidetm/Brave-Origin-Profile-MacOS" target="_blank" rel="noopener noreferrer">
 										Brave Profile (macOS)
 									</a>
 								</li>
@@ -99,22 +99,22 @@ export default function CodeiumFooter() {
 							</h4>
 							<ul className="footer-nav-list">
 								<li>
-									<a href="https://github.com/junksidetm/vector-drawable-nextjs" target="_blank" rel="noopener noreferrer">
+									<a href="https://github.com/mrdarksidetm/vector-drawable-nextjs" target="_blank" rel="noopener noreferrer">
 										Vector Drawable Next.js
 									</a>
 								</li>
 								<li>
-									<a href="https://github.com/junksidetm/WinForge" target="_blank" rel="noopener noreferrer">
+									<a href="https://github.com/mrdarksidetm/WinForge" target="_blank" rel="noopener noreferrer">
 										WinForge Power Tools
 									</a>
 								</li>
 								<li>
-									<a href="https://github.com/junksidetm/Wasm" target="_blank" rel="noopener noreferrer">
+									<a href="https://github.com/mrdarksidetm/Wasm" target="_blank" rel="noopener noreferrer">
 										Wasm High-Speed Engine
 									</a>
 								</li>
 								<li>
-									<a href="https://github.com/junksidetm/Gboard-patches" target="_blank" rel="noopener noreferrer">
+									<a href="https://github.com/mrdarksidetm/Gboard-patches" target="_blank" rel="noopener noreferrer">
 										Gboard Patches (Morphe)
 									</a>
 								</li>
@@ -131,11 +131,11 @@ export default function CodeiumFooter() {
 								<span>Mirrors &amp; Studio</span>
 							</span>
 							<div className="mirror-buttons-group">
-								<a href="https://github.com/junksidetm/" target="_blank" rel="noopener noreferrer" className="mirror-btn github-btn" title="GitHub Main Repository">
+								<a href="https://github.com/mrdarksidetm/" target="_blank" rel="noopener noreferrer" className="mirror-btn github-btn" title="GitHub Main Repository">
 									<svg className="mirror-icon github-icon" viewBox="0 0 24 24" fill="currentColor">
 										<path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
 									</svg>
-									<span>GitHub Main (@junksidetm)</span>
+									<span>GitHub Main (@mrdarksidetm)</span>
 								</a>
 								<a href="https://codeberg.org/mrdarksidetm" target="_blank" rel="noopener noreferrer" className="mirror-btn codeberg-btn" title="Codeberg Mirror">
 									<svg className="mirror-icon codeberg-icon" viewBox="0 0 24 24" fill="currentColor">
@@ -153,13 +153,13 @@ export default function CodeiumFooter() {
 						</div>
 
 						<div className="developer-profile-item">
-							<a href="https://github.com/junksidetm/" target="_blank" rel="noopener noreferrer" className="developer-card-link" aria-label="Developer Profile on GitHub">
+							<a href="https://github.com/mrdarksidetm/" target="_blank" rel="noopener noreferrer" className="developer-card-link" aria-label="Developer Profile on GitHub">
 								<div className="developer-avatar-ring">
-									<img src="https://junksidetm.github.io/developer.png" alt="Developer" className="developer-avatar-img" draggable="false" />
+									<img src="https://mrdarksidetm.github.io/developer.png" alt="Developer" className="developer-avatar-img" draggable="false" />
 								</div>
 								<div className="developer-text-box">
 									<span className="developer-title">Developer ↗</span>
-									<span className="developer-handle">@junksidetm</span>
+									<span className="developer-handle">@mrdarksidetm</span>
 								</div>
 							</a>
 						</div>
@@ -169,7 +169,7 @@ export default function CodeiumFooter() {
 					<div className="footer-bottom-row">
 						<div className="copyright-content">
 							<img
-								src="https://junksidetm.github.io/darkside-studio-logo-black.png"
+								src="https://mrdarksidetm.github.io/darkside-studio-logo-black.png"
 								alt="Darkside Studio Logo"
 								className="footer-studio-logo"
 								draggable="false"
